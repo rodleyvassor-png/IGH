@@ -28,7 +28,7 @@ Aplikasyon an dwe fasil pou itilize, ak yon sistèm koneksyon senp, rechèch rap
 - Fonksyon “dark mode” pou itilizatè ki prefere mòd nwa.
 
 - Posibilite pou mete aplikasyon an an anglè oswa fransè.
-- 
+  
 ### WOULD BE NICE TO HAVE
 - Seksyon “Quiz” oswa “Jwèt konesans” sou istwa gouvènman ayisyen.
 
